@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Someone Special 💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- PAGE 1 -->
+    <section class="page active" id="page1">
+        <h1>Hey You 🌸</h1>
+        <p>I have something to ask you…</p>
+        <button onclick="nextPage(2)">Tell me 👀</button>
+    </section>
+
+    <!-- PAGE 2 -->
+    <section class="page" id="page2">
+        <h1>You make my days brighter ☀️</h1>
+        <p>And I really enjoy talking to you…</p>
+        <button onclick="nextPage(3)">Aww okay 💫</button>
+    </section>
+
+    <!-- PAGE 3 (VALENTINE QUESTION) -->
+    <section class="page" id="page3">
+        <h1>will you be my everything 💖</h1>
+        <div class="buttons">
+            <button class="yes" onclick="nextPage(4)">YES 😊</button>
+            <button class="no" id="noBtn">NO 😜</button>
+        </div>
+    </section>
+
+    <!-- PAGE 4 -->
+    <section class="page" id="page4">
+        <h1>You just made me smile so big 😄</h1>
+        <p>Wait… I still have more to say!</p>
+        <button onclick="nextPage(5)">Next 💌</button>
+    </section>
+
+    <!-- PAGE 5 FINAL LETTER -->
+    <section class="page" id="page5">
+        <h1>💌 A Little Note For You</h1>
+        <p>
+            I don’t know what the future holds,<br>
+            but I know I really like the way you make me feel.<br><br>
+
+            Talking to you makes normal days special,<br>
+            and your smile? Totally unfair advantage 😌<br><br>
+
+            No pressure, no drama —<br>
+            I just wanted to say you’re someone I genuinely adore 💖<br><br>
+
+            will you be my everything 🌹
+        </p>
+        <button onclick="restart()">Start Again 🔄</button>
+    </section>
+
+<script src="script.js"></script>
+</body>
+</html>
